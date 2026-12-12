@@ -1,0 +1,14 @@
+{
+  "session_id": "session-demo-001",
+  "device_id": "device-demo-web",
+  "user_id": "user-demo-17",
+  "start_time": "2026-12-01T10:00:00Z",
+  "last_event_time": "2026-12-01T10:20:00Z",
+  "inactivity_boundary": "2026-12-01T10:50:00Z",
+  "observed_duration_seconds": 1200,
+  "event_count": 4,
+  "conversion_flag": false,
+  "version": 1,
+  "status": "closed_provisional",
+  "supersedes": []
+}

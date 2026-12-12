@@ -1,0 +1,15 @@
+{
+  "event_id": "evt-0001",
+  "schema_version": 1,
+  "event_type": "product_view",
+  "event_time": "2026-12-01T10:00:00Z",
+  "ingested_at": "2026-12-01T10:00:00.150Z",
+  "anonymous_id": "anon-demo-42",
+  "device_id": "device-demo-web",
+  "user_id": null,
+  "source": "web",
+  "properties": {
+    "product_id": "SKU-1024",
+    "category": "electronics"
+  }
+}

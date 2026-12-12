@@ -1,0 +1,14 @@
+{
+  "event_id": "evt-link-0001",
+  "schema_version": 1,
+  "event_type": "session_link",
+  "device_id": "device-demo-web",
+  "anonymous_id": "anon-demo-42",
+  "session_id": "session-demo-001",
+  "user_id": "user-demo-17",
+  "event_time": "2026-12-01T10:15:00Z",
+  "effective_from": "2026-12-01T10:00:00Z",
+  "effective_to": null,
+  "link_version": 1,
+  "evidence_source": "verified-auth-service"
+}
